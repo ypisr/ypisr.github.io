@@ -5,10 +5,12 @@ Isi website diambil dari https://ypisr.id (27 Nov 2026). Semua teks ada di `data
 ## Pratinjau lokal
 `node serve.js` → http://localhost:5181
 
-## Hosting gratis: GitHub Pages dengan nama YPISR
-1. Masuk GitHub (akun Kalisnagul) → https://github.com/organizations/plan → pilih **Free** → nama organisasi **ypisr**.
-2. Di organisasi `ypisr`, buat repositori publik bernama **ypisr.github.io** (kosong).
-3. Unggah isi folder ini (git push). Website tampil di **https://ypisr.github.io**.
+## Hosting gratis: GitHub Pages (AKTIF)
+- Alamat: **https://ypisr.github.io** (online sejak 27 Nov 2026)
+- Repositori: https://github.com/ypisr/ypisr.github.io — organisasi `ypisr`, pemilik akun GitHub **kalisnagul26-ops**
+- Memperbarui website: ubah berkas di folder ini, lalu
+  `git add -A && git commit -m "pesan" && git -c credential.username=kalisnagul26-ops push`
+  (situs ikut berubah sekitar 1 menit kemudian)
 
 ## Pindah ke domain ypisr.id (setelah desain disetujui)
 1. Tambahkan berkas `CNAME` berisi `ypisr.id`, lalu push.
