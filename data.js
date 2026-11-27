@@ -11,7 +11,7 @@ window.YPISR = {
       ekskul: ["Menggambar", "Menyanyi", "Menari"],
       kegiatan: ["Field trip", "Peringatan Hari Kartini"],
       telp: "021-841 1937", wa: "081294479328", email: "tkslametriyadi@gmail.com",
-      foto: "https://ypisr.id/wp-content/uploads/photo-gallery/TKK/Field-trip1.jpg"
+      foto: "assets/foto/tkk-fieldtrip.jpg"
     },
     {
       id: "sdk1", singkat: "SDK ISR I", jenjang: "SD", warna: "#3fa9d6", logo: "assets/logo-sdk1.png",
@@ -31,7 +31,7 @@ window.YPISR = {
       ekskul: ["Tari Tradisional", "Badminton", "Bela Diri Jisai", "English Club", "Pramuka", "Futsal", "Marching Band", "Melukis", "Coding-Robotic", "Sains Club"],
       telp: "021-840 2622", wa: "088210143201", email: "sdkisr2@gmail.com",
       ig: "sdkignslametriyadi_2", igUrl: "https://www.instagram.com/sdkignslametriyadi_2/",
-      foto: "https://ypisr.id/wp-content/uploads/photo-gallery/SDK2/DSC03171.jpg"
+      foto: "assets/foto/sdk2-kegiatan.jpg"
     },
     {
       id: "smpk", singkat: "SMPK ISR", jenjang: "SMP", warna: "#1f5fa8",
@@ -42,7 +42,7 @@ window.YPISR = {
       poin: ["Sekolah Penggerak Angkatan 2", "Tenaga pendidik 65% S1 dan 35% S2", "Retret di Lembah Karmel Cikanyere", "Perkemahan (Perkaju) di Mandalawangi, Cibodas"],
       ekskul: ["Pramuka", "PMR", "Coding", "Robotics", "Seni Tari", "Paduan Suara", "Basket", "Futsal", "Karate", "Paskibra"],
       telp: "021-840 1693", wa: "081288564128", email: "smp.ignslametriyadi@gmail.com",
-      foto: "https://ypisr.id/wp-content/uploads/photo-gallery/SMP-New/IMG_0584.jpg"
+      foto: "assets/foto/smpk-kegiatan.jpg"
     },
     {
       id: "smak", singkat: "SMAK ISR", jenjang: "SMA", warna: "#0b2545",
@@ -54,7 +54,7 @@ window.YPISR = {
       telp: "021-840 3545", wa: "085959377539", email: "smak.ignslamer24@gmail.com",
       ig: "smak_slametriyadi", igUrl: "https://www.instagram.com/smak_slametriyadi/",
       tiktok: "osis.slamer",
-      foto: "https://ypisr.id/wp-content/uploads/photo-gallery/SMAK/IMG_6437_(1).jpg"
+      foto: "assets/foto/smak-kegiatan.jpg"
     }
   ],
 
@@ -69,12 +69,12 @@ window.YPISR = {
   ],
 
   gallery: [
-    { src: "https://ypisr.id/wp-content/uploads/photo-gallery/imported_from_media_libray/IMG-20250929-WA0003-scaled.jpg", ket: "Juara lomba lari antar pelajar se-Jakarta Timur — SMAK" },
-    { src: "https://ypisr.id/wp-content/uploads/photo-gallery/Fasilitas_SMA/DSC_4725.jpg", ket: "Fasilitas sekolah — SMAK" },
-    { src: "https://ypisr.id/wp-content/uploads/photo-gallery/SMP-New/IMG_0584.jpg", ket: "Kegiatan SMPK" },
-    { src: "https://ypisr.id/wp-content/uploads/photo-gallery/SDK2/DSC03171.jpg", ket: "Kegiatan SDK II" },
-    { src: "https://ypisr.id/wp-content/uploads/photo-gallery/TKK/Field-trip1.jpg", ket: "Field trip — TKK" },
-    { src: "https://ypisr.id/wp-content/uploads/photo-gallery/SMAK/IMG_6437_(1).jpg", ket: "Kegiatan SMAK" }
+    { src: "assets/foto/smak-juara-lari.jpg", ket: "Juara lomba lari antar pelajar se-Jakarta Timur — SMAK" },
+    { src: "assets/foto/smak-fasilitas.jpg", ket: "Fasilitas sekolah — SMAK" },
+    { src: "assets/foto/smpk-kegiatan.jpg", ket: "Kegiatan SMPK" },
+    { src: "assets/foto/sdk2-kegiatan.jpg", ket: "Kegiatan SDK II" },
+    { src: "assets/foto/tkk-fieldtrip.jpg", ket: "Field trip — TKK" },
+    { src: "assets/foto/smak-kegiatan.jpg", ket: "Kegiatan SMAK" }
   ],
 
   organ: [

@@ -17,7 +17,7 @@ Isi website diambil dari https://ypisr.id (27 Nov 2026). Semua teks ada di `data
    - `CNAME` www → ypisr.github.io
 3. GitHub → repo → Settings → Pages → Custom domain `ypisr.id` → centang **Enforce HTTPS**.
 
-**Penting:** foto galeri dan foto unit masih diambil dari server WordPress lama (`ypisr.id/wp-content/...`). Sebelum DNS dipindah, foto harus disalin ke `assets/foto/` agar tidak hilang.
+Foto unit dan galeri sudah disalin ke `assets/foto/` (27 Nov 2026), tidak lagi bergantung pada server lama.
 
 ## Temuan di website lama
 Website WordPress lama berisi spam judi/kasino (kategori menu "ufavip777", "casino", dan "Recent Posts" asing). Situs lama kemungkinan diretas; pindah ke situs statis baru ini menutup masalah tersebut.
