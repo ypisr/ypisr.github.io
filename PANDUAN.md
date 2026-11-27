@@ -1,6 +1,11 @@
 # Website Baru YPISR
 
-Isi website diambil dari https://ypisr.id (27 Nov 2026). Semua teks ada di `data.js` (unit, program, galeri, organ yayasan); teks profil, sejarah, dan kontak ada di `index.html`.
+Isi website diambil dari https://ypisr.id (27 Nov 2026). Versi 2 (28 Nov 2026): gaya mengikuti kalisnagul.com, identitas Katolik diperkuat.
+
+Halaman: index.html (Beranda), profil.html, unit.html?u=tkk|sdk1|sdk2|smpk|smak, spmb.html, kontak.html.
+- Data unit, kegiatan/berita, galeri, program, organ yayasan: `data.js` (tambah kegiatan baru di `kegiatan`, paling atas = terbaru).
+- Header, footer, kalender liturgi otomatis (warna & masa liturgi dihitung dari tanggal), tombol WA: `app.js`.
+- Tampilan: `style.css`.
 
 ## Pratinjau lokal
 `node serve.js` → http://localhost:5181
